@@ -1,6 +1,6 @@
 const cateringMenu = {
 
-    Sandwiches: [
+    sandwiches: [
         { id: 1, name: "Egg Salad & Cress", price: 65.00 },
         { id: 2, name: "English Cucumber & Cream Cheese", price: 65.00 },
         { id: 3, name: "Fresh Plum Tomato & English Cheddar w/or without Branston Pickle.", price: 69.00 },
@@ -25,7 +25,7 @@ const cateringMenu = {
         { id: 22, name: "Fresh Hummus w/garlic spread", price: 60.00 }
     ],
 
-    SavouriePlatters: [
+    savouriePlatters: [
         { id: 1, name: "Ploughman’s Lunch", price: 95.00, description: "A selection of imported cheese, fresh fruit, Branston pickle & crusty bread. Serves 6-8." },
         { id: 2, name: "Fresh Veggie Platter", price: 69.00, description: "Fresh seasonal vegetables with four dips: Spicey tomato, stilton, curry & Caesar." },
         { id: 3, name: "Hand-Crafted Hot Appetizers (40 pieces)", price: 80.00, description: "A selection of English sausage rolls, stuffed vol au vents, curry tarts, mini quiches, nova pizza, cream cheese & bacon twist." },
@@ -36,7 +36,7 @@ const cateringMenu = {
         { id: 8, name: "Vegetarian Wrap Platter", price: 65.00, description: "Stilton w/walnut & fuji apple, curried fruits, hummus w/arugula, roasted veggies." }
     ],
 
-    Salads : [
+    salads: [
         { id: 1, name: "Mrs. Gaffney’s famous homemade potato salad", price: 5.00 },
         { id: 2, name: "Cabbage & fresh fruit", price: 6.50 },
         { id: 3, name: "House Salad", price: 7.00, description: "Crisp mesculin, tomato, cucumber, sprouts & croutons. Choice of dressing." },
@@ -44,7 +44,7 @@ const cateringMenu = {
         { id: 5, name: "Baby Greens", price: 7.50, description: "w/English Stilton, fresh berries, croutons, raspberry vinagrette." }
     ],
 
-    FromTheOven: [
+    fromTheOven: [
         { id: 1, name: "Quiche", description: "Available flavors are: Spinach & Mozzarella, Vegetable & Cheddar, Tomato & Cheddar, Tomato & Mozzarella, Broccoli & Cheddar, Bacon & Cheddar, Ham & Swiss, Ham & Cheddar, Portabella Mushroom & Swiss, Portabella Mushroom & Bacon & Swiss, Turkey & Fuji apple & Smoked Gouda, Asparagus & Mascarpone, Zucchini & Swiss, Brie & Ham & Walnut, Seafood (subject to market price), Quiche Lorraine. Other flavors made to order. Medium: 15.00, Large: 35.00, Slice: 9.50. Medium: 6 slices, Large: 14 slices."},
         { id: 2, name: "Chicken Pot Pie", price: 14.00 },
         { id: 3, name: "Beef Wellington", price: "Varies"},
@@ -60,7 +60,7 @@ const cateringMenu = {
         { id: 13, name: "Broccoli Swiss Melt", price: 12.50 }
     ],
 
-    DessertPlatters: [
+    dessertPlatters: [
         { id: 1, name: "Tray of Mini-Desserts", price: 85.00, description: "A tray of 40 scrumptious confections (based on availability): Battenburg, Macaron, Lemon Slice, Chocolate Slice, Chocolate Covered Strawberry." },
     ]
 }

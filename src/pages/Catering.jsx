@@ -40,7 +40,7 @@ function Catering() {
         </ul>
         <h2>-From the Oven-</h2>
         <ul>
-          {cateringMenu.fromtheoven.map(item => (
+          {cateringMenu.fromTheOven.map(item => (
             <li key={item.id}>
               <strong>{item.name}</strong> - <span className="price">${typeof item.price === 'number' ? item.price.toFixed(2) : item.price}</span>
               {item.description && <p>{item.description}</p>}
@@ -58,7 +58,7 @@ function Catering() {
         </ul>
         <h2>-Dessert Platters-</h2>
         <ul>
-          {cateringMenu.dessertplatters.map(item => (
+          {cateringMenu.dessertPlatters.map(item => (
             <li key={item.id}>
               <strong>{item.name}</strong> - <span className="price">${item.price.toFixed(2)}</span>
               {item.description && <p>{item.description}</p>}
