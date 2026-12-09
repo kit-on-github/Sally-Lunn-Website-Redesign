@@ -1,7 +1,7 @@
 import PageContainer from '../components/PageContainer.jsx'
 import OrderType from '../components/OrderType.jsx'
 import './Catering.css'
-import cateringMenu from '../data/cateringmenu.js'
+import cateringMenu from '../data/cateringMenu.js'
 
 function Catering() {
   return (
