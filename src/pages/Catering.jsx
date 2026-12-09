@@ -1,6 +1,7 @@
 import PageContainer from '../components/PageContainer.jsx'
 import OrderType from '../components/OrderType.jsx'
 import './Catering.css'
+import cateringMenu from '../data/cateringmenu.js'
 
 function Catering() {
   return (
@@ -16,6 +17,54 @@ function Catering() {
 
       <section className="catering-form">
         <OrderType />
+      </section>
+
+      <section className="catering-menu">
+        <h2>-Sandwiches-</h2>
+        <ul>
+          {cateringMenu.sandwiches.map(item => (
+            <li key={item.id}>
+              <strong>{item.name}</strong> - <span className="price">${item.price.toFixed(2)}</span>
+              {item.description && <p>{item.description}</p>}
+            </li>
+          ))}
+        </ul>
+        <h2>-Savourie Platters-</h2>
+        <ul>
+          {cateringMenu.savouriePlatters.map(item => (
+            <li key={item.id}>
+              <strong>{item.name}</strong> - <span className="price">${item.price.toFixed(2)}</span>
+              {item.description && <p>{item.description}</p>}
+            </li>
+          ))}
+        </ul>
+        <h2>-From the Oven-</h2>
+        <ul>
+          {cateringMenu.fromtheoven.map(item => (
+            <li key={item.id}>
+              <strong>{item.name}</strong> - <span className="price">${typeof item.price === 'number' ? item.price.toFixed(2) : item.price}</span>
+              {item.description && <p>{item.description}</p>}
+            </li>
+          ))}
+        </ul>
+        <h2>-Salads-</h2>
+        <ul>
+          {cateringMenu.salads.map(item => (
+            <li key={item.id}>
+              <strong>{item.name}</strong> - <span className="price">${item.price.toFixed(2)}</span>
+              {item.description && <p>{item.description}</p>}
+            </li>
+          ))}
+        </ul>
+        <h2>-Dessert Platters-</h2>
+        <ul>
+          {cateringMenu.dessertplatters.map(item => (
+            <li key={item.id}>
+              <strong>{item.name}</strong> - <span className="price">${item.price.toFixed(2)}</span>
+              {item.description && <p>{item.description}</p>}
+            </li>
+          ))}
+        </ul>
       </section>
 
     </PageContainer>

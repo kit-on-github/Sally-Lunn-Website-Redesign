@@ -1,0 +1,31 @@
+.inner-menu-layout {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.inner-menu-layout h1 {
+  font-size: var(--heading-lg);
+  color: var(--color-dark-olive);
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.inner-menu-layout h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.inner-menu-layout ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+}
+
+.inner-menu-layout li {
+  margin-bottom: 1rem;
+}
+
+.inner-menu-layout li p {
+  margin: 0.5rem 0 0 0;
+}

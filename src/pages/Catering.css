@@ -16,3 +16,28 @@
 .catering-introduction p {
   font-size: 1.2rem;
 }
+
+.catering-form {
+  margin-bottom: 3rem;
+}
+
+.catering-menu h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+.catering-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+}
+.catering-menu li {
+  margin-bottom: 1rem;
+}
+.catering-menu li p {
+  margin: 0.5rem 0 0 0;
+}
+.catering-menu .price {
+  font-weight: bold;
+  color: #a1473d;
+}

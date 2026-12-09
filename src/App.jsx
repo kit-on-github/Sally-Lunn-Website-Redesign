@@ -1,6 +1,7 @@
 
 import { Routes, Route } from 'react-router'
 import Menu from './pages/Menu.jsx'
+import InnerMenu from './pages/innerMenu.jsx'
 import Home from './pages/Home.jsx'
 
 import About from './pages/About.jsx'
@@ -22,6 +23,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/menu" element={<Menu />} />
+        <Route path="/inner-menu" element={<InnerMenu />} />
         <Route path="/about" element={<About />} />
         <Route path="/catering" element={<Catering />} />
         <Route path="/rentals" element={<Rentals />} />

@@ -12,3 +12,24 @@
   text-align: center;
   margin-bottom: var(--space-3xl);
 }
+
+.full-menu-link {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--color-dark-olive);
+  border-radius: var(--radius-md);
+  color: var(--color-dark-olive);
+  text-decoration: none;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.full-menu-link:hover {
+  background-color: var(--color-dark-olive);
+  color: var(--color-white);
+}
+
+.full-menu-wrapper {
+  text-align: center;
+  margin-top: -2rem;
+}
