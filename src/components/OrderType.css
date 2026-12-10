@@ -5,7 +5,8 @@
   gap: 2rem;
 }
 
-.order-options {
+.order-options,
+.additional-options {
   display: flex;
   justify-content: center;
   gap: 1.5rem;
@@ -13,7 +14,9 @@
   max-width: 25.5rem;
 }
 
-.order-options button {
+.order-options button,
+.additional-options button,
+.additional-option-link {
   flex: 1 1 0;
   min-width: 0;
   padding: 0.75rem 0.5rem;
@@ -25,7 +28,16 @@
   cursor: pointer;
 }
 
-.order-options button.selected {
+.additional-option-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+}
+
+.order-options button.selected,
+.additional-options button.selected {
   background-color: var(--color-dark-olive);
   color: var(--color-white);
 }

@@ -1,0 +1,40 @@
+.inclusive-teas-layout {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.inclusive-teas-layout h1,
+.inclusive-teas-layout h2 {
+  color: var(--color-dark-olive);
+  text-align: center;
+}
+
+.inclusive-teas-layout h1 {
+  font-size: var(--heading-lg);
+  margin-bottom: 3rem;
+}
+
+.inclusive-teas-layout h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.inclusive-teas-layout ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+}
+
+.inclusive-teas-layout li {
+  margin-bottom: 1rem;
+}
+
+.inclusive-teas-layout li p {
+  margin: 0.5rem 0 0;
+  white-space: pre-line;
+}
+
+.inclusive-teas-layout .price {
+  font-weight: bold;
+  color: #a1473d;
+}
