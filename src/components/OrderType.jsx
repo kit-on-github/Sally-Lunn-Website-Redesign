@@ -4,6 +4,7 @@ import CustomerInformation from './CustomerInformation.jsx'
 import DeliveryAddress from './DeliveryAddress.jsx'
 import DeliveryInstructions from './DeliveryInstructions.jsx'
 import StorePickup from './StorePickup.jsx'
+import { Link } from 'react-router'
 
 function OrderType() {
 
@@ -22,6 +23,20 @@ function OrderType() {
                 Store Pick Up
             </button>
 
+        </div>
+
+        <div className="additional-options">
+            <Link to="/inclusive-teas" className="additional-option-link">
+                Inclusive Teas
+            </Link>
+
+            <Link to="/childrens-teas" className="additional-option-link">
+                Childrens Teas
+            </Link>
+            <Link to="/desserts" className="additional-option-link">
+                Desserts
+            </Link>
+            
         </div>
 
         {selectedOrder === 'delivery' && (

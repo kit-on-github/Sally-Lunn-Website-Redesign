@@ -8,6 +8,9 @@ import About from './pages/About.jsx'
 
 import Catering from './pages/Catering.jsx'
 import Rentals from './pages/Rentals.jsx'
+import InclusiveTeas from './pages/inclusiveTeas.jsx'
+import ChildrensTeas from './pages/childrensTeas.jsx'
+import Desserts from './pages/desserts.jsx'
 
 import SiteLayout from './layouts/SiteLayout.jsx'
 import PageContainer from './components/PageContainer.jsx'
@@ -27,6 +30,9 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/catering" element={<Catering />} />
         <Route path="/rentals" element={<Rentals />} />
+        <Route path="/inclusive-teas" element={<InclusiveTeas />} />
+        <Route path="/childrens-teas" element={<ChildrensTeas />} />
+        <Route path="/desserts" element={<Desserts />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </SiteLayout>
