@@ -1,21 +1,74 @@
 .rental-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 8rem;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid rgba(75, 81, 29, 0.18);
+}
+
+.rental-item h4 {
+  margin: 0 0 var(--space-xs);
+  color: var(--color-dark-olive);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+}
+
+.rental-item-price,
+.rental-item-description {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: var(--line-height-body);
+}
+
+.rental-item-price {
+  margin-bottom: var(--space-xs);
+  font-weight: 700;
+}
+
+.rental-item-price span {
+  font-weight: 400;
+}
+
+.rental-item-description {
+  max-width: 680px;
+}
+
+.rental-item-quantity {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-  margin-bottom: 1.5rem;
+  gap: var(--space-xs);
 }
 
-.rental-item label {
-  color: var(--color-dark-olive);
-  font-size: 1rem;
+.rental-item-quantity label {
+  font-size: var(--text-sm);
+  font-weight: 700;
 }
 
-.rental-item input {
+.rental-item-quantity input {
   width: 100%;
-  padding: 0.85rem 1rem;
-  border: 2px solid var(--color-dark-olive);
-  border-radius: var(--radius-md);
-  background-color: transparent;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid rgba(75, 81, 29, 0.55);
+  border-radius: var(--space-xs);
+  background-color: var(--color-white);
   color: var(--color-dark-olive);
-  font-size: 1rem;
+  font: inherit;
+}
+
+.rental-category + .rental-category {
+  margin-top: var(--space-xl);
+}
+
+.rental-category h3 {
+  margin-bottom: var(--space-xs);
+  color: var(--color-dark-olive);
+  font-size: var(--heading-sm);
+}
+
+@media (max-width: 480px) {
+  .rental-item {
+    grid-template-columns: minmax(0, 1fr) 6rem;
+    gap: var(--space-md);
+  }
 }
