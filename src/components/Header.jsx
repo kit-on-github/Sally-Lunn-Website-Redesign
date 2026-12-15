@@ -22,7 +22,9 @@ function Header() {
 
       {/* Centered logo */}
       <Link to="/" className="site-logo" onClick={closeMenu}>
-        Sally Lunn
+        <span>Sally Lunn's</span>
+        <span className="site-tagline">Tea Room & Restaurant</span>
+        <span className="site-location">Chester, NJ</span>
       </Link>
 
       {/* Right navigation */}

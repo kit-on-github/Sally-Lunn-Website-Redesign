@@ -26,6 +26,9 @@ function OrderType() {
         </div>
 
         <div className="additional-options">
+            <Link to="/catering" className="additional-option-link">
+                Catering Menu
+            </Link>
             <Link to="/inclusive-teas" className="additional-option-link">
                 Inclusive Teas
             </Link>

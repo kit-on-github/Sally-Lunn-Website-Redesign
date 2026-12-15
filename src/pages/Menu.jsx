@@ -28,13 +28,13 @@ function Menu() {
       />
 
       <MenuCategory
-        title="Soups"
-        items={menuItems.soups}
+        title="Salads"
+        items={menuItems.salads}
       />
 
       <MenuCategory
-        title="Salads"
-        items={menuItems.salads}
+        title="Sandwiches"
+        items={menuItems.sandwiches}
       />
 
     <SocialLinks />
