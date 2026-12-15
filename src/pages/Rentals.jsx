@@ -1,6 +1,7 @@
 import PageContainer from '../components/PageContainer.jsx'
 import RentalItemList from '../components/RentalItemList.jsx'
 import RentalGallery from '../components/RentalGallery.jsx'
+import rentalItems from '../data/rentalItems.js'
 import './Rentals.css'
 
 function Rentals() {
@@ -33,6 +34,18 @@ function Rentals() {
       <button type="submit" className="rentals-order-button">
         Order
       </button>
+      <section className="rentals-price-list">
+        <h2>Rental Items</h2>
+        <ul>
+          {rentalItems.map(item => (
+            <li key={item.id}>
+              <strong>{item.name}</strong> - ${item.price.toFixed(2)}
+              {item.unit && ` (${item.unit})`}
+              {item.description && <p>{item.description}</p>}
+            </li>
+          ))}
+        </ul>
+      </section>
 
     </PageContainer>
   )

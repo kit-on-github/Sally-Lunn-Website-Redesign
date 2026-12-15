@@ -13,7 +13,7 @@ function About() {
 
         <div className="about-feature">
             <img
-                src="/images/tea-room.jpg"
+                src="/images/Tea 2.jpg"
                 alt="Interior of Sally Lunn's Tea Shoppe"
             />
         </div>

@@ -1,120 +1,62 @@
 const menuItems = {
-  soups: [
+  teas: [
     {
       id: 1,
-      name: "Soup One",
-      price: "$8.00",
-      image: "/images/menu-placeholder.svg"
+      name: "Cream Tea",
+      price: "$15.50",
+      image: "/images/CreamTea.jpg"
     },
     {
       id: 2,
-      name: "Soup Two",
-      price: "$8.00",
-      image: "/images/menu-placeholder.svg"
+      name: "Basic Afternoon Tea",
+      price: "$25.00",
+      image: "/images/AfternoonTea.jpg"
     },
     {
       id: 3,
-      name: "Soup Three",
-      price: "$8.00",
-      image: "/images/menu-placeholder.svg"
-    },
-    {
-      id: 4,
-      name: "Soup Four",
-      price: "$8.00",
-      image: "/images/menu-placeholder.svg"
-    },
-    {
-      id: 5,
-      name: "Soup Five",
-      price: "$8.00",
-      image: "/images/menu-placeholder.svg"
-    },
-    {
-      id: 6,
-      name: "Soup Six",
-      price: "$8.00",
-      image: "/images/menu-placeholder.svg"
+      name: "Victorian Tea",
+      price: "$5.00",
+      image: "/images/VictorianTea.jpg"
     }
-  ]
-
-  ,
+  ],
   salads: [
     {
       id: 1,
-      name: "Salad One",
-      price: "$7.00",
-      image: "/images/menu-placeholder.svg"
+      name: "Garden Salad",
+      price: "$8.95",
+      image: "/images/GardenSalad.jpg"
     },
     {
       id: 2,
-      name: "Salad Two",
-      price: "$7.00",
-      image: "/images/menu-placeholder.svg"
+      name: "Tri Colored Caesar Salad",
+      price: "$10.00",
+      image: "/images/TriColored.jpg"
     },
     {
       id: 3,
-      name: "Salad Three",
-      price: "$7.00",
-      image: "/images/menu-placeholder.svg"
-    }, 
-    {
-      id: 4,
-      name: "Salad Four",
-      price: "$7.00",
-      image: "/images/menu-placeholder.svg"
-    }, 
-    {
-      id: 5,
-      name: "Salad Five",
-      price: "$7.00",
-      image: "/images/menu-placeholder.svg"
-    }, 
-    {
-      id: 6,
-      name: "Salad Six",
-      price: "$7.00",
-      image: "/images/menu-placeholder.svg"
+      name: "Baby Arugula Salad",
+      price: "$13.50",
+      image: "/images/BabyArugula.jpg"
     }
-  ]
-
-, 
-teas: [
+  ],
+  sandwiches: [
     {
       id: 1,
-      name: "Tea One",
-      price: "$5.00",
-      image: "/images/menu-placeholder.svg"
+      name: "Egg Salad and Cress",
+      price: "$12.95",
+      image: "/images/EggCress.jpg"
     },
     {
       id: 2,
-      name: "Tea Two",
-      price: "$5.00",
-      image: "/images/menu-placeholder.svg"
+      name: "English Cucumber and Cream Cheese",
+      price: "$12.95",
+      image: "/images/CucumberSan.jpg"
     },
     {
       id: 3,
-      name: "Tea Three",
-      price: "$5.00",
-      image: "/images/menu-placeholder.svg"
-    }, 
-    {
-      id: 4,
-      name: "Tea Four",
-      price: "$5.00",
-      image: "/images/menu-placeholder.svg"
-    }, 
-    {
-      id: 5,
-      name: "Tea Five",
-      price: "$5.00",
-      image: "/images/menu-placeholder.svg"
-    },
-    {
-      id: 6,
-      name: "Tea Six",
-      price: "$5.00",
-      image: "/images/menu-placeholder.svg"
+      name: "Imported English Cheddar and Tomato",
+      price: "$14.00",
+      image: "/images/CheddarTomato.jpg"
     }
   ]
 }

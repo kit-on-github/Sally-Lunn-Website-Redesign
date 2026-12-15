@@ -25,8 +25,8 @@
 /* Typography */
 
   /* Font families */
-  --font-body: Arial, Helvetica, sans-serif;
-  --font-heading: Arial, Helvetica, sans-serif;
+  --font-body: Georgia, serif;
+  --font-heading: "Cormorant Garamond", Georgia, serif;
 
   /* Text sizes */
   --text-sm: 0.875rem;
